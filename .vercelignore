@@ -1,0 +1,14 @@
+node_modules
+**/node_modules
+.next
+out
+frontend/dist
+.agents
+.openai
+.git
+playwright-report
+test-results
+*.zip
+*.tsbuildinfo
+docs/qa/*.png
+docs/qa/*.jpg
