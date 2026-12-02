@@ -24,7 +24,7 @@ function reducer(state, action) {
   } catch (error) { return {...state,feedback:{id:crypto.randomUUID(),ok:false,text:error.message}}; }
 }
 export function TradingProvider({children}) {
-  const [state,dispatch] = useReducer(reducer,null,() => {try {return restore(localStorage.getItem(KEY));} catch {return freshState();}});
+  const [state,dispatch] = useReducer(reducer,null,() => {let restored;try{restored=restore(localStorage.getItem(KEY));}catch{restored=freshState();}const persona=new URLSearchParams(window.location.search).get('persona');return persona==='retail'||persona==='desk'?{...restored,active:persona}:restored;});
   const [storageError,setStorageError] = useState('');
   useEffect(() => {try {const {feedback,...saved} = state; void feedback; localStorage.setItem(KEY,JSON.stringify(saved));} catch {setStorageError('Browser storage unavailable. Trades will be lost when this page closes.');}},[state]);
   useEffect(() => { const fn = e => {if (e.key === KEY && e.newValue) dispatch({type:'RESTORE',state:restore(e.newValue)});}; window.addEventListener('storage',fn); return () => window.removeEventListener('storage',fn); },[]);
