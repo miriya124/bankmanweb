@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function ExploreNext({title='Keep your next step clear.',description='Build your understanding here, then practise with virtual funds in the separate Quants Terminal.'}:{title?:string;description?:string}){return <section className="explore-next"><div><span className="eyebrow">CONTINUE WITH QUANTS</span><h2>{title}</h2><p>{description}</p></div><div><Link className="button" href="/dashboard/">Open Quants Terminal ↗</Link><Link className="text-link" href="/learn/">Visit the learning room →</Link></div></section>}

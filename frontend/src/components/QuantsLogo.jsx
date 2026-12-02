@@ -1,0 +1,2 @@
+import {siteUrl} from '../services/navigation.js';
+export default function QuantsLogo(){return <a className="quants-brand" href={siteUrl('/')} target="_top" aria-label="Quants Terminal home"><svg viewBox="0 0 128 128" fill="none" aria-hidden="true"><path d="M88 94A46 46 0 1 1 101 78" stroke="currentColor" strokeWidth="15"/><path d="M39 75L51 68V94L39 87ZM57 64L69 57V84H57ZM75 53L87 46V84H75ZM57 90H83Q88 90 92 94L119 121H99Q94 121 90 117Z" fill="currentColor"/></svg><span>Quants <span className="terminal-word">TERMINAL</span></span></a>}

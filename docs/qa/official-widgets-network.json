@@ -1,0 +1,993 @@
+{
+  "verifiedAt": "2026-11-07",
+  "initialFrames": [
+    {
+      "url": "http://127.0.0.1:4307/"
+    },
+    {
+      "url": "https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale=en#%7B%22symbol%22%3A%22NASDAQ%3AAAPL%22%2C%22interval%22%3A%22D%22%2C%22timezone%22%3A%22Etc%2FUTC%22%2C%22style%22%3A%221%22%2C"
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/datafeed/tv.html?page_url=http%3A%2F%2F127.0.0.1%3A4307%2F&sheriff_origin=http%3A%2F%2F127.0.0.1%3A4307"
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/tv-advanced-chart.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/tv-market-overview.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/tv-ticker-tape.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/al4F_m27lM.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/ii3ull171I.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/n4CquY33Sd.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/1HHfmHQKPR.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/ocOVCCJjiZ.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/DoAblM5Oop.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/GsFeBDKKq9.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/_0BbBUNZLB.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/WPT1mdZ9tC.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/rAeTivbriV.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/oOBAPWjur9.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/tlckp6Ik96.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/Cr8pSZkmoI.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/alZ_PEgzMf.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/5SaRa1pajv.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/ujyZMkM0N7.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/fxQX8qIcP-.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/CL-iBk6g7g.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/Dd984gVOHg.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/LE5whsiwYb.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/RVqNE8tyWa.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/42PhckfqOU.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/NdLp91QroQ.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/fwcPhstYIS.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/e52CItIlVx.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/zXjWWDDf-R.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/IwzYKPDuy9.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/0r206lM_ot.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/eqeL7rz4cM.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/7cx1SWHkTa.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/COOhrtE855.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/hDKTSqMHV3.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/AJbiv76aYP.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/FNg78Fyljc.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/UGQhdJKDVN.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/DNHHyCyPpw.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/UEbs2Gh9MF.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/5TCvW6FJ6w.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/fIoYIgDva6.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/chunks/pjdsRBHHVX.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/datafeed/tv.html?page_url=http%3A%2F%2F127.0.0.1%3A4307%2F&sheriff_origin=http%3A%2F%2F127.0.0.1%3A4307",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/embed-widget/advanced-chart/?locale=en",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/33772.e38878876299c1d33d5c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/27293.4b97d8d75a14078e4896.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/26379.a717110e6749f307ed6d.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/86901.d83870878698deb5b9aa.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/87510.41dbd514619440701961.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/11709.bcd0312befc95fb040a8.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.58667.38cb9424c77864d4af7e.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/88331.8fd3f880f98002afa9ff.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/64164.360c6f821a053a785996.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/runtime-embed_advanced_chart.b72411888bdf972e2537.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/30235.a8dafec297d4bd7121bf.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.73671.adcc31b14005bc781d8f.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.41520.05f6f1c39caf879b845c.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/80580.ec8547202ace51762b59.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/18117.9f0bfec8b4f8e474380f.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/69505.17f578c07c00cc1ee72d.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/13148.32cc01dc01751b91682c.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/79726.eeeee34d57d4c56454bb.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/39974.9f86769d3d9f4cdac0f3.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/86206.af5d5b8cf6613eba27a1.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/7477.473983d777cd66f90434.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/902.0a828cdd752d404ed2fa.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/59160.ee16337fb8bd8871c858.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/21680.58796ed10d752f489cb1.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/3751.931322e7a5d6563dbfa1.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/37287.b31bbb2009a65751e318.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/51676.9e0a05802fc2e56fe933.js",
+      "status": 200
+    },
+    {
+      "url": "https://tradingview-currencies.tradingview.com/conversions_en.json",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/25586.612bdf22b933ff99ec86.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/15338.e1ed54ef303a9f7c16d0.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/21005.43d2065c313a3984b50c.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/52842.a1ea0ec9213a1f49913a.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/39391.afd940628728fc08ab70.js",
+      "status": 200
+    },
+    {
+      "url": "https://s3-symbol-logo.tradingview.com/apple.svg",
+      "status": 200
+    },
+    {
+      "url": "https://s3-symbol-logo.tradingview.com/nvidia.svg",
+      "status": 200
+    },
+    {
+      "url": "https://s3-symbol-logo.tradingview.com/spdr-sandp500-etf-tr.svg",
+      "status": 200
+    },
+    {
+      "url": "https://s3-symbol-logo.tradingview.com/microsoft.svg",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/embed_advanced_chart.12db48b2ec9f583a84f1.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/87684.01e2a6c1bfd738ce4fc6.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/45515.44029606c73a683e7b0c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/24827.995d336ebc221ce465ea.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/26830.ba2563c50eb0d75e0415.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/44106.c1641629d36ea5a66e1b.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/25931.45df02181c4509732d20.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/82723.97fdd65f2012106ff11e.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/24270.ab6731b698a8c2854a90.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/60945.3ce6d6a2686e88907ab3.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/11828.0a273bafc5de50a0d21d.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/95392.9ff500f40c3ec2496a9d.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/89758.0fb4574cacec16f6365d.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/63501.584cc2ddf0b3c55759f0.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/58369.f49a8a6a751ca91afc7e.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/96212.02df0850528492c3a53c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/40782.408660c8c3ea65eb7f3f.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/73298.78c45abeb07ff262efbe.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/69601.89efd23a089fdd5c799c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/98317.2be4fd6f1413f00127c9.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/embed-chart-wrapper.486613f7b979d3bd86bc.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/hip3-disclaimer.d36d64d2e1cdb3b7ffe5.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.17132.da31df1be936a683962b.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/error-renderer.fb0b4994e096450ce607.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.36712.3d2ba635554742ac62bf.js",
+      "status": 200
+    },
+    {
+      "url": "https://scanner-backend.tradingview.com/enum/ordered?id=metrics_full_name,metrics&lang=en&label-product=ytm-metrics-plan.json",
+      "status": 200
+    },
+    {
+      "url": "https://tradingview-currencies.tradingview.com/conversions_en.json",
+      "status": 200
+    },
+    {
+      "url": "https://scanner-backend.tradingview.com/enum/ordered?id=metrics_full_name,metrics&lang=en&label-product=ytm-metrics-plan.json",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/83156.093c7e24a3cbb7352650.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/54920.a43004c6fcf194819ab2.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/73628.9357951d99367f27ed4a.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/34212.e9be9a733e114730a4ea.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/17938.30ba05d6a5393e331827.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/88433.93402c009a27b4660c7b.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/49050.2927a177231fdd0e24c1.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/10338.d2390d17b1509b018826.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/72260.31d6cfe0d16ae931b73c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/86605.a5eaeb30f7d269f97b41.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/17895.76a1c7923a2c986be9ac.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/4906.ad41670b1348a08881da.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/3941.e2495691cea17b3a81c2.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/38782.90818d73e0e3a9a9fe2a.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/71512.32495fb5968e12f510b8.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/32970.0fc88fa63c054a8d7684.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/30148.072e990c76641068d8e3.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/35618.81d13d3eda76f2617a4b.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/50194.ce4fb4dfd959eefc84c7.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/52320.e345ed752d3a20d19467.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/59505.79783aa72b6e29252d0c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/79940.2fef969374a107639792.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/99771.2263ad3910cbd50f3ad4.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/33033.c6e2f4f3c992e76f0e36.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/75592.429748f4bb7f0e400883.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/52392.ea48ad7f58e777978a08.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/57167.ce347a2dd72da4d8ba6d.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/40168.bf6d505111e470bff1f9.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/92210.174496dbf62bc90db59a.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/81784.1817101bad6cf70fcb6e.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/62785.f8f4a7e88093d8b445d0.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/12806.ebcdb8353d0f6e29f187.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/8194.4f7a54289e17bf23e78c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/7618.31d6cfe0d16ae931b73c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/50442.4305e109815882b8e815.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/48008.04fb624b087215e8155b.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/41121.8361642ed331cd769f49.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/31466.820a2164987972417e62.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/98092.8c1a1e9b4d2e6930d8c1.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/88362.6193102e3152806b8b0f.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/91951.e53796999f83c412edaf.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview.com/support/support-portal-problems/?language=en",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/37704.389d13ad4b11d2adf11e.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/64216.669e2428d80c29dce52e.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/23648.15426b22279561d9880b.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/62070.2a35377fd54f0af40874.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/15815.95381f8e004d0d2fa8cf.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/57267.6c14976b27990db10e5b.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/4388.9f1dad97f4d5d9f54011.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/83895.776b91aa4c068db95100.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/29279.a938d79f094934e76b2e.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/93654.7439ff2194d9ec845a87.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/47560.17b6ebdaa2ecdadf8611.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/15632.95f89f591a0ac8d41de2.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/15312.ada365bef40afcbf326c.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/81708.cd5c20a1b89ac82090bd.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/8360.b3bc5d1152f7877820a7.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/94186.b336cd117bc17ca17c02.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/32778.8da44553c51a359c2d73.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/96324.482c20c00a5fe740cf75.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/16122.474f2935825e474029bd.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/35641.1a098ee1890a8eb180a5.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/79549.727b5c58225bbd5ac460.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/42769.aeffd8ea8806bf8deee1.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/35433.de1574b3389800c93ebc.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/12666.70efcd6a4988f1e4e143.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/38487.90132c16e6cdf162dd99.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/11471.a604b3c1f8fe20f77f5f.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/51360.e4b5d87cf4c933a8b0c4.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/88550.d17ee97da393c2bd3290.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/59830.736f471a8d64a8122fd8.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/77711.c4093741cf519199acb9.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/89185.18d77e9249c20dc0676f.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/45089.9bec178ae6dfa90a23f9.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.89618.fe292496e4f33bc5290b.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/71126.02da76fdc8b386367c03.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/18512.944ab6aa52e85458913b.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/907.a46a011417dde6bcc113.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.92004.086cfa61785be24b0c20.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/branding-source.69c0917c9bd4620ec85c.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/chart-widget-gui.f01d715de24b09d31e81.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/95518.df911c5b7db8fde3b324.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/64239.e27cb4ecf30492ac11f6.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/8581.a8cf230767f89bddac62.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/line-tools-icons.9c2aaae4155d31eec949.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/16894.f20a2587721a3dd65668.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/53993.db685e29964379f867c4.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/54367.770841625e78b552c22d.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/74661.bbaacb4e2a5af90a2454.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/94106.4b4e097a303d21bc9781.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/51482.19809a942e8aa9a63c29.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.14622.e092a3fe139ca2adec1b.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/chart-toolbar-hosts.4c4a0a9b730ed174b2f5.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/26041.7ab78feac15f69d70acb.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/38786.45174b240301fc8e8ebd.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.4022.887fe35be244698296f9.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/45098.2058e5e1bf577cc12046.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/53910.e3af042f329fb5f48492.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/widget-sidetoolbar.c8ac3d09cedc75de0723.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/90946.f794ec2513fb86283883.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/52869.d962ab75bd3e1baa5aae.css",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/80281.fd2da723024e526db8b7.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/76297.586bb57bdc6f5eff11ba.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.55636.6c7137a88bbdf9b35015.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/widget-toptoolbar.1c8a5aa1fa9e7ad6d9a3.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.98948.c4896ac37e475e304892.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/5919.21ffd0eb3e004731ca14.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/61798.a705ca555b6726ed47d9.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/12832.a305554cfe9198e9298f.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/93658.f1a746809cf8de1337b0.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/79857.647c9ec20162c27640a0.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/23192.af5075147a2c7a101e45.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/85785.c705e46bc13e9ac21a2d.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/971.e04efbcddc1f253a93cb.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/tpo-study.5072deef3ddcad4cd50f.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.22510.c6272459a17c5398fd7b.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/price-scale-mode-buttons-renderer.33a2afb969293638329c.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/71189.8a708d3f52c2d27b812d.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/87427.f56f1ef5a7b1c85e29c5.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.66922.894331e295264ece89bc.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.40528.289cbeb8632c78beb058.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/overnight-primary-exchange-snackbar-controller.de26290d14997439b451.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/19412.4706e2a19b87a6f20b4a.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/widget-branding-services.1264f39f7aec7ed83e31.js",
+      "status": 200
+    },
+    {
+      "url": "https://widget-sheriff.tradingview-widget.com/sheriff/api/v1/rules/search?origin=http%3A%2F%2F127.0.0.1%3A4307",
+      "status": 204
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/studies.159fa491b05a110e04aa.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/change-interval-dialog.649d15968ad36ffdf2bb.js",
+      "status": 200
+    },
+    {
+      "url": "https://s3-symbol-logo.tradingview.com/apple.svg",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/en.76470.c5168820fd957c6bcb65.js",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/study-pane-views.b0dda96cf2d6b6306840.js",
+      "status": 200
+    },
+    {
+      "url": "https://telemetry.tradingview.com/widget/report",
+      "status": 200
+    },
+    {
+      "url": "https://s3-symbol-logo.tradingview.com/microsoft.svg",
+      "status": 200
+    },
+    {
+      "url": "https://www.tradingview-widget.com/static/bundles/embed/clear-old-settings.f3326ebe943e67b617df.js",
+      "status": 200
+    }
+  ],
+  "errors": [],
+  "overflow": {
+    "width": 360,
+    "scrollWidth": 360
+  }
+}

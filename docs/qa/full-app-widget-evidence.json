@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-11-07",
+  "origin": "http://127.0.0.1:3000",
+  "screenshots": [
+    "docs/qa/full-app-homepage-1440.png",
+    "docs/qa/full-app-homepage-360.png",
+    "docs/qa/full-app-dashboard-1440-dark.png"
+  ],
+  "checks": [
+    {
+      "name": "full-app-homepage-1440 viewport",
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "full-app-homepage-360 viewport",
+      "viewport": 360,
+      "scrollWidth": 360
+    },
+    {
+      "name": "full-app-dashboard-1440-dark viewport",
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "all official elements registered",
+      "value": true
+    },
+    {
+      "name": "official chart iframe created",
+      "value": true,
+      "canvasCount": 7
+    }
+  ],
+  "errors": [
+    "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: '1 hour', exact: true })\u001b[22m\n"
+  ],
+  "providerFailures": [
+    {
+      "url": "https://telemetry.tradingview.com/widget/report",
+      "failure": "net::ERR_ABORTED"
+    }
+  ]
+}

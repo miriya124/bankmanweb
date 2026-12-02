@@ -1,0 +1,27 @@
+{
+  "beforeEntryBytes": 436279,
+  "afterEntryBytes": 260800,
+  "entryReductionPercent": 40.22,
+  "chunks": [
+    {
+      "file": "CapitalSettings-BA6sI5hj.js",
+      "bytes": 1523,
+      "gzipBytes": 871
+    },
+    {
+      "file": "index-DhYvWIkY.js",
+      "bytes": 260800,
+      "gzipBytes": 82708
+    },
+    {
+      "file": "StockChart-ZHyUR3wI.js",
+      "bytes": 172163,
+      "gzipBytes": 56533
+    },
+    {
+      "file": "TerminalDirectory-ZDg-bLgl.js",
+      "bytes": 3726,
+      "gzipBytes": 1572
+    }
+  ]
+}

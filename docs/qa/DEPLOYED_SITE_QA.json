@@ -1,0 +1,139 @@
+{
+  "url": "https://arus-vista.persistentflame2.chatgpt.site",
+  "checkedAt": "2026-11-07T15:05:05.072Z",
+  "browser": "Chrome, fresh isolated context without prior cookies or saved login",
+  "initialCookies": 0,
+  "initialStorageOrigins": 0,
+  "routes": [
+    {
+      "route": "/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/",
+      "heading": "More clarity.\nLess noise.\nYour next move.",
+      "title": "Arus Vista — A clearer view of investing",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/dashboard/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/dashboard/",
+      "heading": "Look closer. Understand more.",
+      "title": "Market workspace | Arus Vista | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/markets/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/markets/",
+      "heading": "A world of markets. A place to understand them.",
+      "title": "Markets & products | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/getting-started/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/getting-started/",
+      "heading": "Understand the process. Keep your information.",
+      "title": "Understand digital onboarding | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/pricing/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/pricing/",
+      "heading": "Small print. In plain sight.",
+      "title": "Transparent pricing | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/features/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/features/",
+      "heading": "Useful tools. Clear purpose.",
+      "title": "Platform Features | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/safety/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/safety/",
+      "heading": "Confidence starts with caution.",
+      "title": "Safety & Investor Protection | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/learn/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/learn/",
+      "heading": "Understand more. Decide more carefully.",
+      "title": "Learn to Invest Responsibly | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/why-us/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/why-us/",
+      "heading": "Clarity is a feature.",
+      "title": "Our Approach & Broker Benchmark | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    },
+    {
+      "route": "/sources/",
+      "status": "passed",
+      "httpStatus": 200,
+      "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/sources/",
+      "heading": "Follow the source.",
+      "title": "Sources, AI Use & Disclosures | Arus Vista",
+      "disclaimer": true,
+      "publicWithoutLogin": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Public pricing calculator: minimum, percentage and USD switch",
+      "status": "passed",
+      "detail": "MYR 2000 -> MYR5 minimum; MYR10000 -> MYR8; USD10000 -> USD10. Zero rejected."
+    },
+    {
+      "name": "Public onboarding completion without personal fields",
+      "status": "passed",
+      "detail": "All five educational steps complete. No identity form fields exist."
+    },
+    {
+      "name": "Public dashboard watchlist add, select and remove",
+      "status": "passed",
+      "detail": "GOOGL added once, selected instrument/chart attribute synchronized, removed successfully."
+    },
+    {
+      "name": "Public mobile dashboard fits 360px and switches instrument",
+      "status": "passed",
+      "detail": {
+        "scrollWidth": 360,
+        "clientWidth": 360
+      }
+    }
+  ],
+  "limitations": [
+    "First-party functional sanity checks only; these do not certify investment accuracy or WCAG conformance.",
+    "Provider-feed data and chart interactions are recorded separately in FULL_APP_WIDGET_QA.md. No precise feed freshness or delay duration is inferred."
+  ],
+  "status": "passed"
+}

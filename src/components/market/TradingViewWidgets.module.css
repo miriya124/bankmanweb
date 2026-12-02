@@ -1,0 +1,23 @@
+.widget { min-width: 0; width: 100%; --tv-widget-accent-color:var(--accent); font-size: 13px; }
+.canvas { position: relative; min-width: 0; width: 100%; }
+.host { width: 100%; height: 100%; min-width: 0; }
+.placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center; background:light-dark(var(--white), var(--white)); color:light-dark(var(--muted), var(--muted)); font-size: 13px; }
+.placeholder strong { font-size: 17px; color:light-dark(var(--muted), var(--muted)); }
+.compact { flex-direction: row; flex-wrap: wrap; gap: 6px 12px; padding: 10px; font-size: 11px; }
+.compact strong { font-size: 12px; }
+.compact > span:not(.loader) { display: none; }
+.compact .retry { padding: 5px 9px; }
+.placeholder a, .attribution a, .disclosure a, .fallback a { text-decoration: underline; text-underline-offset: 3px; }
+.loader { width: 22px; height: 22px; border:2px solid var(--line); border-top-color:var(--line); border-radius: 50%; animation: spin 1s linear infinite; }
+.attribution { min-height: 32px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 8px 10px; font-size: 11px; color:light-dark(var(--muted), var(--muted)); border-top:1px solid light-dark(var(--line), var(--line)); }
+.retry { padding: 8px 16px; border:1px solid var(--line); border-radius: 5px; background: transparent; color: inherit; cursor: pointer; }
+.disclosure { padding: 18px 22px; color: inherit; font-size: 12px; line-height: 1.65; border-left:2px solid var(--line); background:var(--white); }
+.disclosure strong { display: block; font-size: 12px; letter-spacing: .025em; margin-bottom: 5px; }
+.disclosure p { margin: 4px 0; max-width: 100ch; }
+.fallback { padding: 60px 35px; min-height: 430px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; background:var(--white); }
+.fallback h3 { font-size: 25px; margin: 12px 0; }
+.fallback p { max-width: 54ch; font-size: 14px; line-height: 1.7; margin: 10px 0; }
+.eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: 11px; font-weight: 600; color:var(--muted); }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .loader { animation: none; } }
+@media (max-width: 600px) { .canvas { max-height: 460px; } .fallback { padding: 35px 22px; } .disclosure { padding: 15px; } }

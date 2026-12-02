@@ -1,0 +1,119 @@
+{
+  "checkedAt": "2026-11-07",
+  "domain": "https://arus-vista.persistentflame2.chatgpt.site",
+  "initialCookieCount": 0,
+  "httpStatus": 200,
+  "finalUrl": "https://arus-vista.persistentflame2.chatgpt.site/dashboard/",
+  "screenshots": [
+    "docs/qa/public-dashboard-1440-aapl-dark.png",
+    "docs/qa/public-dashboard-1440-msft-dark.png",
+    "docs/qa/public-dashboard-1440-msft-light.png",
+    "docs/qa/public-dashboard-360-msft-dark.png"
+  ],
+  "checks": [
+    {
+      "name": "provider advanced chart frame",
+      "exists": true,
+      "canvasCount": 7
+    },
+    {
+      "name": "official module definitions",
+      "value": true
+    },
+    {
+      "name": "public-dashboard-1440-aapl-dark width",
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "workspace instrument switch",
+      "heading": "MSFT",
+      "widgetSymbol": "NASDAQ:MSFT"
+    },
+    {
+      "name": "public-dashboard-1440-msft-dark width",
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "all widget light attributes",
+      "values": [
+        {
+          "tag": "TV-TICKER-TAPE",
+          "theme": "light"
+        },
+        {
+          "tag": "TV-ADVANCED-CHART",
+          "theme": "light"
+        },
+        {
+          "tag": "TV-MARKET-OVERVIEW",
+          "theme": "light"
+        }
+      ]
+    },
+    {
+      "name": "public-dashboard-1440-msft-light width",
+      "viewport": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "name": "public-dashboard-360-msft-dark width",
+      "viewport": 360,
+      "scrollWidth": 360
+    }
+  ],
+  "errors": [],
+  "failedRequests": [
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/markets/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/pricing/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/sources/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/learn/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/why-us/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/safety/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://arus-vista.persistentflame2.chatgpt.site/dashboard/",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "https://telemetry.tradingview.com/widget/report",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "providerModuleResponses": [
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/tv-market-overview.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/tv-advanced-chart.js",
+      "status": 200
+    },
+    {
+      "url": "https://widgets.tradingview-widget.com/w/en/tv-ticker-tape.js",
+      "status": 200
+    }
+  ]
+}
