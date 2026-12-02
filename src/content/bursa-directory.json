@@ -1,0 +1,5277 @@
+[
+  {
+    "ticker": "1TECH",
+    "name": "OneTech Solutions Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "3A",
+    "name": "Three-A Resources Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "3REN",
+    "name": "3Ren Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "99SMART",
+    "name": "99 Speed Mart Retail Holdings Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "A1AKK",
+    "name": "A1 A.K. Koh Group Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "AASIA",
+    "name": "Astral Asia Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "AAX",
+    "name": "AirAsia X Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "ABLEGLOB",
+    "name": "Able Global Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ABLEGRP",
+    "name": "AbleGroup Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "ABMB",
+    "name": "Alliance Bank Malaysia Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ACME",
+    "name": "Acme Holdings Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ACO",
+    "name": "ACO Group Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "ADB",
+    "name": "Autocount Dotcom Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "ADVCON",
+    "name": "Advancecon Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ADVENTA",
+    "name": "Adventa Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "AEM",
+    "name": "AE Multi Holdings Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "AEMULUS",
+    "name": "Aemulus Holdings Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "AEON",
+    "name": "AEON Co. (Malaysia) Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "AEONCR",
+    "name": "AEON Credit Service (M) Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "AFFIN",
+    "name": "Affin Bank Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "AFUJIYA",
+    "name": "ABM Fujiya Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "AGMO",
+    "name": "Agmo Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "AGRICOR",
+    "name": "Agricore CS Holdings Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "AGX",
+    "name": "AGX Group Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "AHB",
+    "name": "AHB Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "AHEALTH",
+    "name": "Apex Healthcare Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "AIM",
+    "name": "Advance Information Marketing Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "AIMFLEX",
+    "name": "Aimflex Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "AIZO",
+    "name": "AIZO Group Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "AJI",
+    "name": "Ajinomoto (Malaysia) Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "AJIYA",
+    "name": "Ajiya Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "ALAM",
+    "name": "Alam Maritim Resources Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ALCOM",
+    "name": "Alcom Group Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "ALLIANZ",
+    "name": "Allianz Malaysia Bhd.",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "ALPHA",
+    "name": "Alpha IVF Group Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "ALRICH",
+    "name": "Aldrich Resources Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "AMBANK",
+    "name": "AMMB Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "AME",
+    "name": "AME Elite Consortium Berhad",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "AMLEX",
+    "name": "Amlex Holdings Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "AMTEL",
+    "name": "Amtel Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "AMWAY",
+    "name": "Amway (Malaysia) Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "ANALABS",
+    "name": "Analabs Resources Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ANCOMLB",
+    "name": "Ancom Logistics Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "ANCOMNY",
+    "name": "Ancom Nylex Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ANEKA",
+    "name": "Aneka Jaringan Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ANNJOO",
+    "name": "Ann Joo Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "AORB",
+    "name": "Alpha Ocean Resources Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "APB",
+    "name": "APB Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "APEX",
+    "name": "Apex Equity Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "APM",
+    "name": "APM Automotive Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "APOLLO",
+    "name": "Apollo Food Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "APPASIA",
+    "name": "AppAsia Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "ARANK",
+    "name": "A-Rank Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "ARBB",
+    "name": "ARB Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "ARK",
+    "name": "ARK Resources Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ARKA",
+    "name": "ARKA Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "ARMADA",
+    "name": "Bumi Armada Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ARTRONIQ",
+    "name": "Artroniq Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "ASB",
+    "name": "Advance Synergy Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "ASDION",
+    "name": "Asdion Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "ASIABRN",
+    "name": "Asia Brands Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "ASIAFLE",
+    "name": "Asia File Corporation Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ASIAPAC",
+    "name": "Asian Pac Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ASIAPLY",
+    "name": "Asia Poly Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ASM",
+    "name": "ASM Automation Group Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ASTEEL",
+    "name": "ASTEEL Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ASTINO",
+    "name": "Astino Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ASTRA",
+    "name": "Astramina Group Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "ASTRO",
+    "name": "Astro Malaysia Holdings Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "ATECH",
+    "name": "Aurelius Technologies Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "ATLAN",
+    "name": "Atlan Holdings Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "AUMAS",
+    "name": "Aumas Resources Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "AURO",
+    "name": "AURO Holdings Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "AURORA",
+    "name": "Aurora Italia International Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "AUTORIS",
+    "name": "Autoris Group Holdings Bhd",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "AVALAND",
+    "name": "AVALAND Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "AVANGAAD",
+    "name": "Avangaad Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "AVI",
+    "name": "Avillion Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "AWANTEC",
+    "name": "AwanBiru Technology Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "AWC",
+    "name": "AWC Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "AXIATA",
+    "name": "Axiata Group Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "AXTERIA",
+    "name": "Axteria Group Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "AYER",
+    "name": "AYER Holdings Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "AYS",
+    "name": "AYS Ventures Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "AZAMJAYA",
+    "name": "Azam Jaya Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "AZRB",
+    "name": "Ahmad Zaki Resources Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "BABA",
+    "name": "Baba Eco Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "BAT",
+    "name": "British American Tobacco Malaysia Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "BAUTO",
+    "name": "Bermaz Auto Berhad",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "BCB",
+    "name": "BCB BHD",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "BCMALL",
+    "name": "BCM Alliance Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "BDB",
+    "name": "Bina Darulaman Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "BEDI",
+    "name": "BEDI Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "BENALEC",
+    "name": "Benalec Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "BERTAM",
+    "name": "Bertam Alliance Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "BESHOM",
+    "name": "BesHom Holdings Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "BETA",
+    "name": "Betamek Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "BHIC",
+    "name": "Boustead Heavy Industries Corporation Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "BIG",
+    "name": "B.I.G. Industries Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "BIMB",
+    "name": "Bank Islam Malaysia Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "BINACOM",
+    "name": "Binasat Communications Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "BINTAI",
+    "name": "Bintai Kinden Corp. Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "BIOHLDG",
+    "name": "Bioalpha Holdings Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "BIPORT",
+    "name": "Bintulu Port Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "BJASSET",
+    "name": "Berjaya Assets Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "BJCORP",
+    "name": "Berjaya Corp. Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "BJFOOD",
+    "name": "Berjaya Food Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "BJLAND",
+    "name": "Berjaya Land Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "BKAWAN",
+    "name": "Batu Kawan Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "BLDPLNT",
+    "name": "BLD Plantation Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "BMGREEN",
+    "name": "BM GreenTech Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "BNASTRA",
+    "name": "Binastra Corporation Berhad",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "BONIA",
+    "name": "Bonia Corp. Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "BORNOIL",
+    "name": "Borneo Oil Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "BOXPAK",
+    "name": "Box-Pak (Malaysia) Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "BPPLAS",
+    "name": "BP Plastics Holding Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "BPURI",
+    "name": "Bina Puri Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "BRIGHT",
+    "name": "Bright Packaging Industry Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "BSLCORP",
+    "name": "BSL Corporation Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "BTECH",
+    "name": "Brite-Tech Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "BTM",
+    "name": "BTM Resources Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "BURSA",
+    "name": "Bursa Malaysia Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "BVLH",
+    "name": "BV Land Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "BWYS",
+    "name": "BWYS Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CAB",
+    "name": "CAB Cakaran Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CABNET",
+    "name": "Cabnet Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "CAMRES",
+    "name": "CAM Resources Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CANONE",
+    "name": "Can-One Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CAPITALA",
+    "name": "Capital A Berhad",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "CAREPLS",
+    "name": "Careplus Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CARIMIN",
+    "name": "Carimin Petroleum Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "CARLORINO",
+    "name": "Carlo Rino Group Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "CARLSBG",
+    "name": "Carlsberg Brewery Malaysia Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "CARZO",
+    "name": "Carzo Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "CATCHA",
+    "name": "Catcha Digital Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "CBHB",
+    "name": "CBH Engineering Holding Berhad",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "CBIP",
+    "name": "CB Industrial Product Holding Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CCIB",
+    "name": "CC International Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "CCK",
+    "name": "CCK Consolidated Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "CDB",
+    "name": "CelcomDigi Berhad",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "CEB",
+    "name": "Cape EMS Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "CEKD",
+    "name": "CEKD Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CENGILD",
+    "name": "Cengild Medical Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "CENSOF",
+    "name": "Censof Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "CEPAT",
+    "name": "Cepatwawasan Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CEPCO",
+    "name": "Concrete Engineering Products Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "CETECH",
+    "name": "CE Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CFM",
+    "name": "Computer Forms (Malaysia) Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "CGB",
+    "name": "Central Global Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "CHB",
+    "name": "Critical Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "CHEETAH",
+    "name": "Cheetah Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "CHGP",
+    "name": "Chin Hin Group Property Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "CHHB",
+    "name": "Country Heights Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "CHINHIN",
+    "name": "Chin Hin Group Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "CHINTEK",
+    "name": "Chin Teck Plantations Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CHINWEL",
+    "name": "Chin Well Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CHOOBEE",
+    "name": "Choo Bee Metal Industries Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "CHUAN",
+    "name": "Chuan Huat Resources Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "CIHLDG",
+    "name": "C.I. Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CIMB",
+    "name": "CIMB Group Holdings Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "CITAGLB",
+    "name": "Citaglobal Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "CJCEN",
+    "name": "CJ Century Logistics Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "CKI",
+    "name": "Cuckoo International (Mal) Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "CLASSITA",
+    "name": "Classita Holdings Bhd",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "CLITE",
+    "name": "Chemlite Innovation Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CLOUD",
+    "name": "Cloudaron Group Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "CLOUDPT",
+    "name": "Cloudpoint Technology Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "CME",
+    "name": "CME Group Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "CMSB",
+    "name": "Cahya Mata Sarawak Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "CNASIA",
+    "name": "CN Asia Corporation Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CNERGEN",
+    "name": "Cnergenz Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "CNH",
+    "name": "Citra Nusa Holdings Bhd",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "CNOUHUA",
+    "name": "China Ouhua Winery Holdings Ltd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "COASTAL",
+    "name": "Coastal Contracts Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "COLFORM",
+    "name": "Colform Group Berhad",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "COMFORT",
+    "name": "Comfort Gloves Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "COMPUGT",
+    "name": "Compugates Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "CORAZA",
+    "name": "Coraza Integrated Technology Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "COSMOS",
+    "name": "Cosmos Technology International Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CPETECH",
+    "name": "CPE Technology Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CRESBLD",
+    "name": "Crest Builder Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "CRESNDO",
+    "name": "Crescendo Corp. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "CREST",
+    "name": "Crest Group Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "CRPMATE",
+    "name": "Cropmate Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CSCSTEL",
+    "name": "CSC Steel Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CTOS",
+    "name": "CTOS Digital Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "CUSCAPI",
+    "name": "Cuscapi Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "CVIEW",
+    "name": "Country View Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "CWG",
+    "name": "CWG Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "CYBERE",
+    "name": "Cyberjaya Education Group Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "CYL",
+    "name": "CYL Corporation Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "CYPARK",
+    "name": "Cypark Resources Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "D&O",
+    "name": "D&O Green Technologies Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "DANCO",
+    "name": "Dancomech Holdings Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "DATAPRP",
+    "name": "Dataprep Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "DAY3",
+    "name": "Daythree Digital Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "DAYANG",
+    "name": "Dayang Enterprise Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "DCHCARE",
+    "name": "DC Healthcare Holdings Bhd",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "DELEUM",
+    "name": "Deleum Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "DENGKIL",
+    "name": "Wawasan Dengkil Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "DESTINI",
+    "name": "Destini Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "DFCITY",
+    "name": "DFCITY Group Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "DFX",
+    "name": "Divfex Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "DGB",
+    "name": "DGB Asia Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "DIALOG",
+    "name": "Dialog Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "DIGISTA",
+    "name": "Digistar Corp. Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "DKLS",
+    "name": "DKLS Industries Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "DKSH",
+    "name": "DKSH Holdings (Malaysia) Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "DLADY",
+    "name": "Dutch Lady Milk Industries Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "DNEX",
+    "name": "Dagang NeXchange Berhad",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "DNONCE",
+    "name": "D'nonce Technology Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "DOMINAN",
+    "name": "Dominant Enterprise Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "DPHARMA",
+    "name": "Duopharma Biotech Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "DPIH",
+    "name": "DPI Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "DPS",
+    "name": "DPS Resources Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "DRBHCOM",
+    "name": "DRB-Hicom Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "DSR",
+    "name": "DSR Taiko Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "DSS",
+    "name": "DS Sigma Holdings Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "DUFU",
+    "name": "Dufu Technology Corp. Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "DUTALND",
+    "name": "DutaLand Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "DXN",
+    "name": "DXN Holdings Bhd",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "DYNAFNT",
+    "name": "Dynafront Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "DYNAMIC",
+    "name": "Total Dynamic Holdings Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "E&O",
+    "name": "Eastern & Oriental Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "EAH",
+    "name": "EA Holdings Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "ECA",
+    "name": "ECA Integrated Solution Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "ECM",
+    "name": "ECM Libra Group Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "ECOFIRS",
+    "name": "EcoFirst Consolidated Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ECOHLDS",
+    "name": "Ecobuilt Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ECOMATE",
+    "name": "Ecomate Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "ECONBHD",
+    "name": "Econpile Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ECOSHOP",
+    "name": "Eco-Shop Marketing Berhad",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "ECOWLD",
+    "name": "Eco World Development Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "EDARAN",
+    "name": "Edaran Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "EDELTEQ",
+    "name": "Edelteq Holdings Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "EDEN",
+    "name": "Eden Inc. Berhad",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "EDGENTA",
+    "name": "UEM Edgenta Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "EDUSPEC",
+    "name": "Eduspec Holdings Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "EFFICEN",
+    "name": "Efficient E-Solutions Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "EFORCE",
+    "name": "Excel Force MSC Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "EFRAME",
+    "name": "Econframe Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "EG",
+    "name": "EG Industries Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "EIB",
+    "name": "Ecoscience International Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "EIG",
+    "name": "Esthetics International Group Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "EITA",
+    "name": "EITA Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "EKOVEST",
+    "name": "Ekovest Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "EKSONS",
+    "name": "Eksons Corp. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ELKDESA",
+    "name": "ELK-Desa Resources Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ELRIDGE",
+    "name": "Elridge Energy Holdings Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ELSOFT",
+    "name": "Elsoft Research Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "EMCC",
+    "name": "Evergreen Max Cash Capital Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "EMETALL",
+    "name": "Eonmetall Group Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "EMICO",
+    "name": "Emico Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ENCORP",
+    "name": "Encorp Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ENEST",
+    "name": "Enest Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ENGKAH",
+    "name": "Eng Kah Corp. Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "ENGTEX",
+    "name": "Engtex Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ENPRO",
+    "name": "Enproserve Group Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "ENRA",
+    "name": "ENRA Group Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "EPB",
+    "name": "EPB Group Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "EPICON",
+    "name": "Epicon Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "EPMB",
+    "name": "EP Manufacturing Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ERDASAN",
+    "name": "Erdasan Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ESAFE",
+    "name": "Eversafe Rubber Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "ESCERAM",
+    "name": "ES Ceramics Technology Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "ETH",
+    "name": "EquitiesTracker Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "EUPE",
+    "name": "EUPE Corp. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "EURO",
+    "name": "Euro Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "EUROSP",
+    "name": "Eurospan Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "EVD",
+    "name": "EVD Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "EVERGRN",
+    "name": "Evergreen Fibreboard Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "EWICAP",
+    "name": "EWI Capital Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "EXSIMHB",
+    "name": "Exsim Hospitality Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "F&N",
+    "name": "Fraser & Neave Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "FACBIND",
+    "name": "FACB Industries Inc. Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "FAREAST",
+    "name": "Far East Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "FARLIM",
+    "name": "Farlim Group (Malaysia) Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "FAST",
+    "name": "Fast Energy Holdings Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "FAVCO",
+    "name": "Favelle Favco Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "FBG",
+    "name": "FBG Holdings Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "FCW",
+    "name": "FCW Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "FEYTECH",
+    "name": "Feytech Holdings Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "FFB",
+    "name": "Farm Fresh Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "FIAMMA",
+    "name": "Fiamma Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "FIBON",
+    "name": "Fibon Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "FIBRO",
+    "name": "Fibromat (M) Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "FIHB",
+    "name": "Federal International Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "FIMACOR",
+    "name": "Fima Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "FINTEC",
+    "name": "Fintec Global Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "FITTERS",
+    "name": "Fitters Diversified Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "FLBHD",
+    "name": "Focus Lumber Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "FLEXI",
+    "name": "Flexidynamic Holdings Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "FM",
+    "name": "FM Global Logistics Holdings Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "FOCUS",
+    "name": "Focus Dynamics Group Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "FOCUSP",
+    "name": "Focus Point Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "FPGROUP",
+    "name": "Foundpac Group Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "FPHB",
+    "name": "Farm Price Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "FPI",
+    "name": "Formosa Prosonic Industries Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "FRONTKN",
+    "name": "Frontken Corp. Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "FSBM",
+    "name": "FSBM Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "G3",
+    "name": "G3 Global Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "GADANG",
+    "name": "Gadang Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "GAMUDA",
+    "name": "Gamuda Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "GASMSIA",
+    "name": "Gas Malaysia Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "GBAY",
+    "name": "Greater Bay Holdings Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "GBGAQRS",
+    "name": "Gabungan AQRS Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "GCAP",
+    "name": "G Capital Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "GCB",
+    "name": "Guan Chong Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "GCE",
+    "name": "Grand Central Enterprises Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "GDB",
+    "name": "GDB Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "GDEX",
+    "name": "GDEX Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "GENETEC",
+    "name": "Genetec Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "GENM",
+    "name": "Genting Malaysia Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "GENP",
+    "name": "Genting Plantations Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "GENTING",
+    "name": "Genting Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "GESHEN",
+    "name": "Ge-Shen Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "GFM",
+    "name": "GFM Services Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "GIIB",
+    "name": "GIIB Holdings Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "GKENT",
+    "name": "George Kent (Malaysia) Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "GLBHD",
+    "name": "Golden Land Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "GLOMAC",
+    "name": "Glomac Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "GLOTEC",
+    "name": "Globaltec Formation Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "GLXT",
+    "name": "Glostrext Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "GMUTUAL",
+    "name": "Gromutual Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "GOB",
+    "name": "Global Oriental Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "GOCEAN",
+    "name": "Green Ocean Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "GOHUB",
+    "name": "GO Hub Capital Berhad",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "GOINNO",
+    "name": "GO INNOVATE ASIA BHD",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "GOPENG",
+    "name": "Gopeng Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "GPACKET",
+    "name": "Green Packet Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "GPHAROS",
+    "name": "Golden Pharos Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "GPP",
+    "name": "GPP Resources Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "GREATEC",
+    "name": "Greatech Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "GREENYB",
+    "name": "Greenyield Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "GTRONIC",
+    "name": "Globetronics Technology Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "GUH",
+    "name": "GUH Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "GUOCO",
+    "name": "GuocoLand (Malaysia) Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HAILY",
+    "name": "Haily Group Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "HANDAL",
+    "name": "Handal Energy Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "HAPSENG",
+    "name": "Hap Seng Consolidated Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "HARBOUR",
+    "name": "Harbour-Link Group Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "HARISON",
+    "name": "Harrisons Holdings Malaysia Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "HARNLEN",
+    "name": "Harn Len Corporation Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "HARTA",
+    "name": "Hartalega Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HAWK",
+    "name": "Steel Hawk Bhd.",
+    "sector": "Energy minerals"
+  },
+  {
+    "ticker": "HBGLOB",
+    "name": "HB Global Ltd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "HCK",
+    "name": "HCK Capital Group Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HEGROUP",
+    "name": "HE Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HEIM",
+    "name": "Heineken Malaysia Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "HENGYUAN",
+    "name": "Hengyuan Refining Company Bhd",
+    "sector": "Energy minerals"
+  },
+  {
+    "ticker": "HEVEA",
+    "name": "HeveaBoard Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HEXCAP",
+    "name": "Hextar Capital Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HEXCARE",
+    "name": "Hextar Healthcare Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HEXIND",
+    "name": "Hextar Industries Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HEXRTL",
+    "name": "Hextar Retail Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "HEXTAR",
+    "name": "Hextar Global Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "HEXTECH",
+    "name": "Hextar Technologies Solutions Berhad.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "HEXZA",
+    "name": "Hexza Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "HHHCORP",
+    "name": "Hiap Huat Holdings Bhd.",
+    "sector": "Energy minerals"
+  },
+  {
+    "ticker": "HHRG",
+    "name": "HHRG BERHAD",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "HI",
+    "name": "Hi Mobility Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "HIAPTEK",
+    "name": "Hiap Teck Venture Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "HIBISCS",
+    "name": "Hibiscus Petroleum Bhd.",
+    "sector": "Energy minerals"
+  },
+  {
+    "ticker": "HIGHTEC",
+    "name": "Kumpulan H&L High-Tech Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HIL",
+    "name": "HIL Industries Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HKB",
+    "name": "Hartanah Kenyalang Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "HLBANK",
+    "name": "Hong Leong Bank Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HLCAP",
+    "name": "Hong Leong Capital Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HLFG",
+    "name": "Hong Leong Financial Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HLIND",
+    "name": "Hong Leong Industries Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "HLT",
+    "name": "HLT Global Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "HM",
+    "name": "Harvest Miracle Capital Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "HOHUP",
+    "name": "Ho Hup Construction Co. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HOMERIZ",
+    "name": "Homeritz Corp. Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "HONGSENG",
+    "name": "Hong Seng Consolidated Berhad",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "HPI",
+    "name": "Hydropipes Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HPMT",
+    "name": "HPMT Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "HPPHB",
+    "name": "HPP Holdings Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "HSPLANT",
+    "name": "Hap Seng Plantations Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "HSSEB",
+    "name": "HSS Engineers Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "HTPADU",
+    "name": "HeiTech Padu Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "HUAYANG",
+    "name": "Hua Yang Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "HUBLINE",
+    "name": "Hubline Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "HUMEIND",
+    "name": "Hume Cement Industries Berhad",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "HUPSENG",
+    "name": "Hup Seng Industries Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "HWATAI",
+    "name": "Hwa Tai Industries Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "HWGB",
+    "name": "Ho Wah Genting Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "IBHD",
+    "name": "I-Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "IBRACO",
+    "name": "Ibraco Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ICENTS",
+    "name": "Icents Group Holdings Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "ICONIC",
+    "name": "Iconic Worldwide Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "ICTZONE",
+    "name": "ICT Zone Asia Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "IDBTECH",
+    "name": "IDB Technologies Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "IDEAL",
+    "name": "Ideal Capital Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "IFCAMSC",
+    "name": "IFCA MSC Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "IGBB",
+    "name": "IGB Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "IHB",
+    "name": "Infraharta Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "IHH",
+    "name": "IHH Healthcare Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "IJM",
+    "name": "IJM Corporation Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "IMASPRO",
+    "name": "Imaspro Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "INARI",
+    "name": "Inari Amertron Berhad",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "INCKEN",
+    "name": "Inch Kenneth Kajang Rubber Plc",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "INFOM",
+    "name": "Infomina Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "INFOTEC",
+    "name": "Infoline Tec Group Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "INGENIEU",
+    "name": "Ingenieur Gudang Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "INNATURE",
+    "name": "Innature bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "INNITY",
+    "name": "Innity Corp. Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "INNO",
+    "name": "Innoprise Plantations Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "INSAS",
+    "name": "Insas Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "INTA",
+    "name": "Inta Bina Group Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "IOICORP",
+    "name": "IOI Corporation Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "IOIPG",
+    "name": "IOI Properties Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "IQGROUP",
+    "name": "IQ Group Holdings Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "IREKA",
+    "name": "Ireka Corp. Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "IRIS",
+    "name": "IRIS Corp. Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "ITMAX",
+    "name": "Itmax System Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "ITRONIC",
+    "name": "Industronics Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "IWCITY",
+    "name": "Iskandar Waterfront City Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "JADI",
+    "name": "Jadi Imaging Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "JAG",
+    "name": "JAG Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "JAGAAPP",
+    "name": "Jagasolution Berhad",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "JAKS",
+    "name": "JAKS Resources Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "JASKITA",
+    "name": "Jasa Kita Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "JAYCORP",
+    "name": "Jaycorp Berhad",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "JCBNEXT",
+    "name": "JcbNext Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "JCY",
+    "name": "JCY International Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "JETSON",
+    "name": "Kumpulan Jetson Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "JFTECH",
+    "name": "JF Technology Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "JHM",
+    "name": "JHM Consolidation Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "JIANKUN",
+    "name": "Jiankun International Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "JISHAN",
+    "name": "Jishan Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "JKGLAND",
+    "name": "JKG Land Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "JOE",
+    "name": "Joe Holding Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "JOHAN",
+    "name": "Johan Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "JPG",
+    "name": "Johor Plantations Group Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "JSB",
+    "name": "Jentayu Sustainables Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "JTGROUP",
+    "name": "Jati Tinggi Group Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "JTIASA",
+    "name": "Jaya Tiasa Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "K1",
+    "name": "K-One Technology Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "KAB",
+    "name": "Kinergy Advancement Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KAMDAR",
+    "name": "Kamdar Group (M) Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "KANGER",
+    "name": "Kanger International Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KAREX",
+    "name": "Karex Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KARYON",
+    "name": "Karyon Industries Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KAWAN",
+    "name": "Kawan Food Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "KEINHIN",
+    "name": "Kein Hing International Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KEN",
+    "name": "Ken Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KENANGA",
+    "name": "Kenanga Investment Bank Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "KENERGY",
+    "name": "Kawan Renergy Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KERJAYA",
+    "name": "Kerjaya Prospek Group Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KESM",
+    "name": "KESM Industries Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "KEYASIC",
+    "name": "Key ASIC Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "KEYFIELD",
+    "name": "Keyfield International Berhad",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "KFIMA",
+    "name": "Kumpulan Fima Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KGB",
+    "name": "Kelington Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KGROUP",
+    "name": "Key Alliance Group Berhad",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "KGW",
+    "name": "KGW Group Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "KHB",
+    "name": "KHPT Holdings Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KHEESAN",
+    "name": "Khee San Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "KHIND",
+    "name": "Khind Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "KHJB",
+    "name": "Kim Hin Joo (Malaysia) Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "KIALIM",
+    "name": "Kia Lim Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "KIMHIN",
+    "name": "Kim Hin Industry Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KIMLUN",
+    "name": "Kimlun Corp. Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KITACON",
+    "name": "Kumpulan Kitacon Berhad",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "KJTS",
+    "name": "KJTS Group Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "KKB",
+    "name": "KKB Engineering Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "KLK",
+    "name": "Kuala Lumpur Kepong Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KLUANG",
+    "name": "Kluang Rubber Co. (Malaya) Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KMLOONG",
+    "name": "Kim Loong Resources Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KNM",
+    "name": "KNM Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KNUSFOR",
+    "name": "Knusford Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "KOBAY",
+    "name": "Kobay Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KOMARK",
+    "name": "Komarkcorp Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "KOPI",
+    "name": "Oriental Kopi Holdings Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "KOSSAN",
+    "name": "Kossan Rubber Industries Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "KOTRA",
+    "name": "Kotra Industries Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "KPJ",
+    "name": "KPJ Healthcare Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "KPPROP",
+    "name": "Kerjaya Prospek Property Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "KPS",
+    "name": "Kumpulan Perangsang Selangor Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "KPSCB",
+    "name": "KPS Consortium Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "KRETAM",
+    "name": "Kretam Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KRONO",
+    "name": "Kronologi Asia Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "KSENG",
+    "name": "Keck Seng (Malaysia) Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "KSL",
+    "name": "KSL Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "KSSC",
+    "name": "K. Seng Seng Corp. Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "KTC",
+    "name": "Kim Teck Cheong Consolidated Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "KTI",
+    "name": "KTI Landmark Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "KUB",
+    "name": "KUB Malaysia Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "KUCHAI",
+    "name": "Kuchai Development Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "KUCINGKO",
+    "name": "Kucingko Sdn Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "KYM",
+    "name": "KYM Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "L&G",
+    "name": "Land & General Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "L&PBHD",
+    "name": "L&P Global Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "LAGENDA",
+    "name": "Lagenda Properties Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "LANDMRK",
+    "name": "Landmarks Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "LAYHONG",
+    "name": "Lay Hong Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "LBALUM",
+    "name": "LB Aluminium Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LBICAP",
+    "name": "LBI Capital Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "LBS",
+    "name": "LBS Bina Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "LCTITAN",
+    "name": "Lotte Chemical Titan Holdings Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "LEBTECH",
+    "name": "Lebtech Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "LEESK",
+    "name": "Lee Swee Kiat Group Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LEFORM",
+    "name": "Leform Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LEONFB",
+    "name": "Leon Fuat Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LFECORP",
+    "name": "LFE Corporation Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "LFG",
+    "name": "Lianson Fleet Group Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "LGMS",
+    "name": "LGMS Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "LHI",
+    "name": "Leong Hup International Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "LIENHOE",
+    "name": "Lien Hoe Corp. Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "LIIHEN",
+    "name": "Lii Hen Industries Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "LIONIND",
+    "name": "Lion Industries Corp. Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LIONPSIM",
+    "name": "Lion Posim Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LKL",
+    "name": "LKL International Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "LOTUS",
+    "name": "Lotus Kfm Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "LOTUSCIR",
+    "name": "Lotus Circular Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "LPI",
+    "name": "LPI Capital Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "LSH",
+    "name": "Lim Seong Hai Capital Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "LSTEEL",
+    "name": "Leader Steel Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "LTKM",
+    "name": "LTKM Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "LUSTER",
+    "name": "Luster Industries Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "LUXCHEM",
+    "name": "Luxchem Corp. Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "LWSABAH",
+    "name": "Life Water Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "LYC",
+    "name": "LYC Healthcare Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "LYSAGHT",
+    "name": "Lysaght Galvanized Steel Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "M&A",
+    "name": "M & A Equity Holdings Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "M&G",
+    "name": "Marine & General Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MAA",
+    "name": "MAA Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MAG",
+    "name": "MAG Holdings Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MAGMA",
+    "name": "Magma Group Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MAGNA",
+    "name": "Magna Prima Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MAGNI",
+    "name": "Magni-Tech Industries Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "MAGNUM",
+    "name": "Magnum Berhad",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "MAHSING",
+    "name": "Mah Sing Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MALAKOF",
+    "name": "Malakoff Corporation Bhd",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "MALPAC",
+    "name": "Malpac Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MALTON",
+    "name": "Malton Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MANULFE",
+    "name": "Manulife Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MARCO",
+    "name": "Marco Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "MASTEEL",
+    "name": "Malaysia Steel Works (KL) Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MASTER",
+    "name": "Master-Pack Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MATANG",
+    "name": "Matang Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MATRIX",
+    "name": "Matrix Concepts Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MAXIM",
+    "name": "Maxim Global Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MAXIS",
+    "name": "Maxis Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "MAXLAND",
+    "name": "Maxland Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MAYBANK",
+    "name": "Malayan Banking Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MAYBULK",
+    "name": "Maybulk Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "MAYU",
+    "name": "MAYU GLOBAL GROUP Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "MBL",
+    "name": "Muar Ban Lee Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MBMR",
+    "name": "MBM Resources Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "MBN",
+    "name": "MYMBN Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MBRIGHT",
+    "name": "Meta Bright Group Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "MBSB",
+    "name": "MBSB Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MCEHLDG",
+    "name": "MCE Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MCEMENT",
+    "name": "Malayan Cement Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MCLEAN",
+    "name": "MClean Technologies Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "MCOM",
+    "name": "MCOM Holdings Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "MEDIA",
+    "name": "Media Prima Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "MEGAFB",
+    "name": "Mega Fortris Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MELATI",
+    "name": "Melati Ehsan Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MELEWAR",
+    "name": "Melewar Industrial Group Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MENANG",
+    "name": "Menang Corporation (M) Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MENTIGA",
+    "name": "Mentiga Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MERCURY",
+    "name": "Mercury Industries Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MERIDIAN",
+    "name": "Meridian Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MERSEC",
+    "name": "Mercury Securities Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MESTRON",
+    "name": "Mestron Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "METRO",
+    "name": "Metro Healthcare Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "METROD",
+    "name": "Metrod Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MFCB",
+    "name": "Mega First Corp. Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "MFGROUP",
+    "name": "Manforce Group Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "MFLOUR",
+    "name": "Malayan Flour Mills Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MGB",
+    "name": "MGB Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "MGRC",
+    "name": "Malaysian Genomics Resource Centre Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "MHB",
+    "name": "Malaysia Marine & Heavy Engineering Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MHC",
+    "name": "MHC Plantations Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MI",
+    "name": "Mi Technovation Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MICROLN",
+    "name": "Microlink Solutions Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "MIECO",
+    "name": "Mieco Chipboard Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MIKROMB",
+    "name": "Mikro MSC Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "MILUX",
+    "name": "Milux Corp. Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "MINHO",
+    "name": "Minho (Malaysia) Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MINOX",
+    "name": "Minox International Group Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "MISC",
+    "name": "MISC Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "MITRA",
+    "name": "Mitrajaya Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MJPERAK",
+    "name": "Majuperak Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MKH",
+    "name": "MKH Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MKHOP",
+    "name": "MKH Oil Palm (East Kalimantan) Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MKLAND",
+    "name": "MK Land Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MLAB",
+    "name": "Mlabs Systems Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "MMAG",
+    "name": "MMAG Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "MMIS",
+    "name": "MMIS Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MMSV",
+    "name": "MMS Ventures Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MNC",
+    "name": "MNC Wireless Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "MNHLDG",
+    "name": "MN Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MNRB",
+    "name": "MNRB Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MOBILIA",
+    "name": "Mobilia Holdings Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "MPAY",
+    "name": "ManagePay Systems Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "MPI",
+    "name": "Malaysian Pacific Industries Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "MPIRE",
+    "name": "Mpire Global Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MPSOL",
+    "name": "Matrix Parking Solution Holdings Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "MQTECH",
+    "name": "MQ Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MRCB",
+    "name": "Malaysian Resources Corp. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MRDIY",
+    "name": "MR. D.I.Y. Group (M) Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "MSB",
+    "name": "MSB Global Group Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "MSC",
+    "name": "Malaysia Smelting Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "MSM",
+    "name": "MSM Malaysia Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MSNIAGA",
+    "name": "Mesiniaga Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "MSTGOLF",
+    "name": "MST Golf Group Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "MTAG",
+    "name": "MTAG Group Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "MTEC",
+    "name": "Master Tec Group Bhd",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "MTOUCHE",
+    "name": "mTouche Technology Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "MTRONIC",
+    "name": "Metronic Global Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "MUDA",
+    "name": "Muda Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "MUDAJYA",
+    "name": "Mudajaya Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MUH",
+    "name": "Multi-Usage Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MUHIBAH",
+    "name": "Muhibbah Engineering (M) Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "MUIIND",
+    "name": "Malayan United Industries Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "MUIPROP",
+    "name": "MUI Properties Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "MULPHA",
+    "name": "Mulpha International Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "MYAXIS",
+    "name": "MyAxis Group Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "MYCRON",
+    "name": "Mycron Steel Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "MYNEWS",
+    "name": "Mynews Holdings Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "MYTECH",
+    "name": "MyTech Group Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "N2N",
+    "name": "N2N Connect Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "NADIBHD",
+    "name": "Gagasan Nadi Cergas Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "NAIM",
+    "name": "Naim Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "NATGATE",
+    "name": "Nationgate Holdings Berhad",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "NCT",
+    "name": "NCT Alliance Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "NE",
+    "name": "Northeast Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "NESTCON",
+    "name": "Nestcon Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "NESTLE",
+    "name": "Nestle (Malaysia) Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "NETX",
+    "name": "NetX Holdings Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "NEXG",
+    "name": "NEXG Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "NEXGRAM",
+    "name": "Nexgram Holdings Berhad",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "NGGB",
+    "name": "Nextgreen Global Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "NHB",
+    "name": "NuEnergy Holdings Bhd",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "NHFATT",
+    "name": "New Hoong Fatt Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "NICE",
+    "name": "Niche Capital Emas Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "NIHSIN",
+    "name": "Ni Hsin Group Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "NORTHERN",
+    "name": "Northern Solar Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "NOTION",
+    "name": "Notion VTec Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "NOVA",
+    "name": "Nova Wellness Group Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "NOVAMSC",
+    "name": "Nova MSC Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "NP",
+    "name": "Novelplus Technology Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "NPS",
+    "name": "Nova Pharma Solutions Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "NSOP",
+    "name": "Negri Sembilan Oil Palms Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "NTPM",
+    "name": "NTPM Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "OASIS",
+    "name": "Oasis Harvest Corporation Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "OBHB",
+    "name": "OB Holdings Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "OCB",
+    "name": "OCB Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "OCK",
+    "name": "OCK Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "OCNCASH",
+    "name": "Oceancash Pacific Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "OCR",
+    "name": "OCR Group Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "OFB",
+    "name": "Ocean Fresh Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "OFI",
+    "name": "Oriental Food Industries Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "OHM",
+    "name": "Oasis Home Holding Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "OIB",
+    "name": "Oriental Interest Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "OKA",
+    "name": "OKA Corporation Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "OLYMPIA",
+    "name": "Olympia Industries Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "OMESTI",
+    "name": "Omesti Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "ONEGLOVE",
+    "name": "One Glove Group Bhd",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "OPENSYS",
+    "name": "OpenSys (M) Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "OPPSTAR",
+    "name": "Oppstar Berhad",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "OPTIMAX",
+    "name": "Optimax Holdings Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "ORGABIO",
+    "name": "Orgabio Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "ORIENT",
+    "name": "Oriental Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "ORNA",
+    "name": "Ornapaper Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "OSK",
+    "name": "OSK Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "OSKVI",
+    "name": "OSK Ventures International Bhd.",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "OVERSEA",
+    "name": "Oversea Enterprise Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "OVH",
+    "name": "Ocean Vantage Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "OWG",
+    "name": "Only World Group Holdings Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "OXB",
+    "name": "Oxford Innotech Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "P&O",
+    "name": "Pacific & Orient Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PA",
+    "name": "P.A. Resources Berhad",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "PADINI",
+    "name": "Padini Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "PANAMY",
+    "name": "Panasonic Manufacturing Malaysia Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "PANDA",
+    "name": "Panda Eco System Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "PANSAR",
+    "name": "Pansar Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PANTECH",
+    "name": "Pantech Group Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "PAOS",
+    "name": "Paos Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "PARAGON",
+    "name": "Paragon Union Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PARAMON",
+    "name": "Paramount Corp. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PARKSON",
+    "name": "Parkson Holdings Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "PARKWD",
+    "name": "Parkwood Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PARLO",
+    "name": "Parlo Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "PASDEC",
+    "name": "Pasdec Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PASUKGB",
+    "name": "Pasukhas Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PBA",
+    "name": "PBA Holdings Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "PBBANK",
+    "name": "Public Bank Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PBSB",
+    "name": "PBS Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "PCCS",
+    "name": "PCCS Group Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "PCHEM",
+    "name": "PETRONAS Chemicals Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PDZ",
+    "name": "PDZ Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "PEB",
+    "name": "Pimpinan Ehsan Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PECCA",
+    "name": "Pecca Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PEKAT",
+    "name": "Pekat Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PENERGY",
+    "name": "Petra Energy Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PENSONI",
+    "name": "Pensonic Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "PENTA",
+    "name": "Pentamaster Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PEOPLE",
+    "name": "PEOPLElogy Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "PERDANA",
+    "name": "Perdana Petroleum Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "PERMAJU",
+    "name": "Permaju Industries Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "PERSTIM",
+    "name": "Perusahaan Sadur Timah Malaysia (Perstima) Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "PERTAMA",
+    "name": "Pertama Digital Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "PESONA",
+    "name": "Pesona Metro Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PESTEC",
+    "name": "Pestec International Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PETDAG",
+    "name": "Petronas Dagangan Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PETGAS",
+    "name": "Petronas Gas Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "PETRONM",
+    "name": "Petron Malaysia Refining & Marketing Bhd.",
+    "sector": "Energy minerals"
+  },
+  {
+    "ticker": "PGB",
+    "name": "Propel Global Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PGF",
+    "name": "PGF Capital Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "PGLOBAL",
+    "name": "Pantech Global Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "PGLOBE",
+    "name": "Paragon Globe Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PHARMA",
+    "name": "Pharmaniaga Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PHB",
+    "name": "Pegasus Heights Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PICORP",
+    "name": "Progressive Impact Corp. Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "PIE",
+    "name": "P.I.E. Industrial Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "PINEAPP",
+    "name": "Pineapple Resources Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PINEPAC",
+    "name": "Pinehill Pacific Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PING",
+    "name": "Ping Edge Technology Berhad",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PJBUMI",
+    "name": "PJBUMI BERHAD",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PLABS",
+    "name": "PeterLabs Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PLB",
+    "name": "PLB Engineering Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "PLENITU",
+    "name": "Plenitude Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PLINTAS",
+    "name": "Prolintas Infra Business Trust",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PLS",
+    "name": "PLS Plantations Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PLYTEC",
+    "name": "PLYTEC Holding Berhad",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PMBTECH",
+    "name": "PMB Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PMCK",
+    "name": "PMCK Berhad",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "PMCORP",
+    "name": "Pan Malaysia Corp. Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "PMETAL",
+    "name": "Press Metal Aluminium Holdings Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PMIBHD",
+    "name": "Pan Merchant Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PNEPCB",
+    "name": "PNE PCB Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "POHKONG",
+    "name": "Poh Kong Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "POHUAT",
+    "name": "Poh Huat Resources Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "POLYDM",
+    "name": "Polydamic Group Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "POS",
+    "name": "Pos Malaysia Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "PPB",
+    "name": "PPB Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PPHB",
+    "name": "Public Packages Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PPJACK",
+    "name": "Pappajack Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "PRESTAR",
+    "name": "Prestar Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "PRG",
+    "name": "PRG Holdings Berhad",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PRIVA",
+    "name": "Privasia Technology Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "PRKCORP",
+    "name": "Perak Corp. Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "PRTASCO",
+    "name": "Protasco Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PTARAS",
+    "name": "Pintaras Jaya Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "PTRANS",
+    "name": "Perak Transit Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "PTRB",
+    "name": "PT Resources Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "PTT",
+    "name": "PTT Synergy Group Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "PUC",
+    "name": "PUC Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "PUNCAK",
+    "name": "Puncak Niaga Holdings Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "PWF",
+    "name": "PWF Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "PWROOT",
+    "name": "Power Root Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "PWRWELL",
+    "name": "Powerwell Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "QES",
+    "name": "Qes Group Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "QL",
+    "name": "QL Resources Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "QUALITY",
+    "name": "Quality Concrete Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "RADIUM",
+    "name": "Radium Development Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "RALCO",
+    "name": "Ralco Corp. Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "RAMSSOL",
+    "name": "Ramssol Group Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "RANHILL",
+    "name": "Ranhill Utilities Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "RAPID",
+    "name": "Rapid Synergy Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "RCECAP",
+    "name": "RCE Capital Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "REACHTEN",
+    "name": "Reach Ten Holdings Berhad",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "REDTONE",
+    "name": "REDtone Digital Berhad",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "REKATECH",
+    "name": "Rekatech Capital Bhd",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "RENEUCO",
+    "name": "Reneuco Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "RESINTC",
+    "name": "Resintech Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "REVENUE",
+    "name": "Revenue Group Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "REX",
+    "name": "Rex Industry Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "REXIT",
+    "name": "Rexit Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "RGB",
+    "name": "RGB International Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "RGS",
+    "name": "Ray Go Solar Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "RGTBHD",
+    "name": "RGT Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "RGTECH",
+    "name": "Radiant Globaltech Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "RHBBANK",
+    "name": "RHB Bank Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "RHONEMA",
+    "name": "Rhone Ma Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "RKI",
+    "name": "Rhong Khen International Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "RL",
+    "name": "Reservoir Link Energy Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ROHAS",
+    "name": "Rohas Tecnic Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "RPLANET",
+    "name": "RedPlanet Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "RSAWIT",
+    "name": "Rimbunan Sawit Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "RTECH",
+    "name": "Richtech Digital Berhad",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "RTSTECH",
+    "name": "RTS Technology Holdings Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "RVIEW",
+    "name": "Riverview Rubber Estates Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "S&FCAP",
+    "name": "S & F Capital Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "SAB",
+    "name": "Southern Acids (Malaysia) Bhd.",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "SAFETY",
+    "name": "Safetyware Group Bhd",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "SAG",
+    "name": "Signature Alliance Group Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "SALCON",
+    "name": "Salcon Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SALIRAN",
+    "name": "Saliran Group Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SALUTE",
+    "name": "Salutica Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "SAM",
+    "name": "SAM Engineering & Equipment (M) Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SAMAIDEN",
+    "name": "Samaiden Group Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "SAMCHEM",
+    "name": "Samchem Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SANICHI",
+    "name": "Sanichi Technology Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SAPIND",
+    "name": "Sapura Industrial Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SAPRES",
+    "name": "Sapura Resources Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SASBADI",
+    "name": "Sasbadi Holdings Bhd",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "SBAGAN",
+    "name": "Sungei Bagan Rubber Co. (Malaya) Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SBCCORP",
+    "name": "SBC Corporation Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SBH",
+    "name": "SBH Marine Holdings Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "SCB",
+    "name": "Sik Cheong Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "SCBUILD",
+    "name": "SC Estate Builder Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SCC",
+    "name": "SCC Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SCGBHD",
+    "name": "Southern Cable Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SCGM",
+    "name": "SCGM Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SCIB",
+    "name": "Sarawak Consolidated Industries Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "SCICOM",
+    "name": "Scicom (MSC) Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "SCIENTX",
+    "name": "Scientex Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SCIPACK",
+    "name": "Scientex Packaging (Ayer Keroh) Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SCNWOLF",
+    "name": "Scanwolf Corp. Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SCOMNET",
+    "name": "Supercomnet Technologies Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SCOPE",
+    "name": "Scope Industries Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "SDCG",
+    "name": "Solar District Cooling Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SDG",
+    "name": "SD Guthrie Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SDRED",
+    "name": "Selangor Dredging Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SDS",
+    "name": "SDS Group Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "SEACERA",
+    "name": "Seacera Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SEAL",
+    "name": "Seal Incorporated Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SEALINK",
+    "name": "Sealink International Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SEB",
+    "name": "Seremban Engineering Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SEDANIA",
+    "name": "Sedania Innovator Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "SEEHUP",
+    "name": "See Hup Consolidated Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "SEERS",
+    "name": "Seers Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SEG",
+    "name": "SEG International Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "SEM",
+    "name": "7-Eleven Malaysia Holdings Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "SENDAI",
+    "name": "Eversendai Corp Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SENFONG",
+    "name": "Seng Fong Holdings Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SENHENG",
+    "name": "Senheng New Retail Berhad",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "SERNKOU",
+    "name": "Sern Kou Resources Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SERSOL",
+    "name": "Sersol Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SET",
+    "name": "Swift Energy Technology Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SFPTECH",
+    "name": "SFP Tech Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SG",
+    "name": "Saudigold Group Bhd",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "SHANG",
+    "name": "Shangri-La Hotels Malaysia Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "SHCHAN",
+    "name": "Sin Heng Chan (Malaya) Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SHH",
+    "name": "SHH Resources Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SHL",
+    "name": "SHL Consolidated Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SIGN",
+    "name": "Signature International Bhd.",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "SIME",
+    "name": "Sime Darby Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SIMEPROP",
+    "name": "Sime Darby Property Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SINARAN",
+    "name": "Sinaran Advance Group Bhd",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "SINKUNG",
+    "name": "Sin-Kung Logistics Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "SJC",
+    "name": "Seni Jaya Corp. Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "SKBSHUT",
+    "name": "SKB Shutters Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SKPRES",
+    "name": "SKP Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SKYGATE",
+    "name": "Skygate Solutions Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SKYWLD",
+    "name": "Skyworld Development Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SLIC",
+    "name": "SL Innovation Capital Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "SLP",
+    "name": "SLP Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SLVEST",
+    "name": "Solarvest Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SMART",
+    "name": "Smart Asia Chemical Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SMCAP",
+    "name": "Sinmah Capital Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SMETRIC",
+    "name": "Securemetric Berhad",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "SMI",
+    "name": "South Malaysia Industries Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SMILE",
+    "name": "Smile-Link Healthcare Global Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "SMISCOR",
+    "name": "SMIS Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SMRT",
+    "name": "SMRT Holdings Berhad",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "SMTRACK",
+    "name": "SMTrack Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "SNOWFIT",
+    "name": "Snowfit Group Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "SNS",
+    "name": "SNS Network Technology Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "SNTORIA",
+    "name": "Sentoria Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SOLID",
+    "name": "Solid Automotive Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SOLUTN",
+    "name": "Solution Group Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SOP",
+    "name": "Sarawak Oil Palms Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SORENTO",
+    "name": "Sorento Capital Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SPRING",
+    "name": "Spring Art Holdings Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SPRITZER",
+    "name": "Spritzer Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "SPSETIA",
+    "name": "S P Setia Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SPTOTO",
+    "name": "Sports Toto Berhad",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "SRIDGE",
+    "name": "Silver Ridge Holdings Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "SSB8",
+    "name": "Southern Score Builders Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "SSF",
+    "name": "SSF Home Group Bhd",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "SSTEEL",
+    "name": "Southern Steel Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "STAR",
+    "name": "Star Media Group Berhad",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "STRAITS",
+    "name": "Straits Energy Resources Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SUBUR",
+    "name": "Subur Tiasa Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "SUCCESS",
+    "name": "Success Transformer Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "SUMI",
+    "name": "Sumisaujana Group Berhad",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "SUNCON",
+    "name": "Sunway Construction Group Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SUNLOGY",
+    "name": "ES Sunlogy Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SUNMOW",
+    "name": "Sunmow Holding Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SUNSURIA",
+    "name": "Sunsuria Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SUNVIEW",
+    "name": "Sunview Group Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "SUNWAY",
+    "name": "Sunway Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SUNZEN",
+    "name": "Sunzen Group Bhd",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "SUPERLN",
+    "name": "Superlon Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SUPERMX",
+    "name": "Supermax Corp. Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SUPREME",
+    "name": "Supreme Consolidated Resources Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "SURIA",
+    "name": "Suria Capital Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "SWIFT",
+    "name": "Swift Haulage Berhad",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "SWKPLNT",
+    "name": "Sarawak Plantation Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "SWSCAP",
+    "name": "SWS Capital Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SYCAL",
+    "name": "Sycal Ventures Berhad",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "SYGROUP",
+    "name": "Shin Yang Group Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "SYMLIFE",
+    "name": "Symphony Life Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "SYNERGY",
+    "name": "Synergy House Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "SYSTECH",
+    "name": "Systech Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "T7GLOBAL",
+    "name": "T7 Global Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "TAANN",
+    "name": "Ta Ann Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "TAFI",
+    "name": "TAFI Industries Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "TAGHILL",
+    "name": "Taghill Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "TAKAFUL",
+    "name": "Syarikat Takaful Malaysia Keluarga Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TALAMT",
+    "name": "Talam Transform Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TALIWRK",
+    "name": "Taliworks Corp. Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "TAMBUN",
+    "name": "Tambun Indah Land Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TANCO",
+    "name": "Tanco Holdings Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TAS",
+    "name": "TAS Offshore Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "TASCO",
+    "name": "TASCO Bhd",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "TASHIN",
+    "name": "Tashin Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "TAWIN",
+    "name": "TA Win Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "TCHONG",
+    "name": "Tan Chong Motor Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "TCS",
+    "name": "TCS Group Holdings Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "TDEX",
+    "name": "Technodex Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "TDM",
+    "name": "TDM Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TECGUAN",
+    "name": "Teck Guan Perdana Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TECHBASE",
+    "name": "Techbase Industries Berhad",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "TECHBND",
+    "name": "Techbond Group Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TECHNAX",
+    "name": "Techna-X Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TECHSTORE",
+    "name": "TECHSTORE BERHAD",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "TEKSENG",
+    "name": "Tek Seng Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TELADAN",
+    "name": "Teladan Group Bhd",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TENAGA",
+    "name": "Tenaga Nasional Bhd",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "TEOSENG",
+    "name": "Teo Seng Capital Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TEXCHEM",
+    "name": "Texchem Resources Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "TEXCYCL",
+    "name": "Tex Cycle Technology (M) Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "TFP",
+    "name": "TFP Solutions Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "TGL",
+    "name": "Teo Guan Lee Corp. Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "TGUAN",
+    "name": "Thong Guan Industries Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "THETA",
+    "name": "Theta Edge Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "THPLANT",
+    "name": "TH Plantations Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "THRIVEN",
+    "name": "Thriven Global Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TIENWAH",
+    "name": "Tien Wah Press Holdings Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "TIMECOM",
+    "name": "TIME dotCom Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "TIMWELL",
+    "name": "Timberwell Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "TITIJYA",
+    "name": "Titijaya Land Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TJSETIA",
+    "name": "Tuju Setia Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "TM",
+    "name": "Telekom Malaysia Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "TMCLIFE",
+    "name": "TMC Life Sciences Bhd.",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "TMK",
+    "name": "TMK Chemical Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TNLOGIS",
+    "name": "Tiong Nam Logistics Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "TOMEI",
+    "name": "Tomei Consolidated Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "TOMYPAK",
+    "name": "Tomypak Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TONGHER",
+    "name": "Tong Herr Resources Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "TOPGLOV",
+    "name": "Top Glove Corporation Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "TOPMIX",
+    "name": "Topmix Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "TOPVISN",
+    "name": "Topvision Eye Specialist Bhd",
+    "sector": "Health services"
+  },
+  {
+    "ticker": "TOYOVEN",
+    "name": "Toyo Ventures Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "TPC",
+    "name": "TPC Plus Bhd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "TPTEC",
+    "name": "TP Tec Holding Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "TRC",
+    "name": "TRC Synergy Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "TRIMODE",
+    "name": "Tri-Mode System (M) Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "TRIVE",
+    "name": "Trive Property Group Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "TROP",
+    "name": "Tropicana Corp. Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TSA",
+    "name": "TSA Group Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "TSH",
+    "name": "TSH Resources Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "TSIC",
+    "name": "TSiC Bhd.",
+    "sector": "Miscellaneous"
+  },
+  {
+    "ticker": "TSRCAP",
+    "name": "TSR Capital Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "TTVHB",
+    "name": "TT Vision Holdings Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "TUNEPRO",
+    "name": "Tune Protect Group Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "TURBO",
+    "name": "Turbo-Mech Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "TURIYA",
+    "name": "Turiya Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "TWL",
+    "name": "TWL Holdings Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "TXCD",
+    "name": "Txcd Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "UCHITEC",
+    "name": "Uchi Technologies Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "UCREST",
+    "name": "UCrest Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "UEMS",
+    "name": "UEM Sunrise Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "ULICORP",
+    "name": "United U-LI Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "UMC",
+    "name": "UMediC Group Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "UMCCA",
+    "name": "United Malacca Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "UMS",
+    "name": "UMS Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "UMSNGB",
+    "name": "UMS-Neiken Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "UNIMECH",
+    "name": "Unimech Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "UNIQUE",
+    "name": "Unique Fire Holdings Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "UNISEM",
+    "name": "Unisem (M) Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "UNITRAD",
+    "name": "Unitrade Industries Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "UNIWALL",
+    "name": "Uni Wall Aps Holdings Bhd",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "UOADEV",
+    "name": "UOA Development Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "UPA",
+    "name": "UPA Corporation Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "UTAMA",
+    "name": "UCI Resources Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "UTDPLT",
+    "name": "United Plantations Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "UUE",
+    "name": "UUE Holdings Berhad",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "UWC",
+    "name": "UWC Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "UZMA",
+    "name": "Uzma Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "VANTNRG",
+    "name": "Vantris Energy Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "VANZO",
+    "name": "Vanzo Holdings Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "VARIA",
+    "name": "Varia Berhad",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "VELESTO",
+    "name": "Velesto Energy Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "VELOCITY",
+    "name": "VELOCITY CAPITAL PARTNER Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "VERSATL",
+    "name": "Versatile Creative Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "VINVEST",
+    "name": "Vinvest Capital Holdings Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "VIS",
+    "name": "VisDynamics Holdings Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "VITROX",
+    "name": "Vitrox Corp. Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "VIZIONE",
+    "name": "Vizione Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "VLB",
+    "name": "Vestland Bhd",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "VOLCANO",
+    "name": "Volcano Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "VS",
+    "name": "V.S. Industry Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "VSOLAR",
+    "name": "Vsolar Group Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "VSTECS",
+    "name": "VSTECS Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "VTC",
+    "name": "VETECE Holdings Berhad",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "WAJA",
+    "name": "Waja Konsortium Bhd",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "WANGZNG",
+    "name": "Wang-Zheng Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "WARISAN",
+    "name": "Warisan TC Holdings Bhd.",
+    "sector": "Commercial services"
+  },
+  {
+    "ticker": "WASCO",
+    "name": "Wasco Berhad",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "WATTA",
+    "name": "Watta Holding Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "WAVEFRNT",
+    "name": "WaveFront Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "WCEHB",
+    "name": "WCE Holdings Berhad",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "WCT",
+    "name": "WCT Holdings Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "WEGMANS",
+    "name": "Wegmans Holdings Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "WELLCAL",
+    "name": "Wellcall Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "WELLCHIP",
+    "name": "Well Chip Group Bhd.",
+    "sector": "Retail trade"
+  },
+  {
+    "ticker": "WELLS",
+    "name": "Wellspire Holdings Bhd.",
+    "sector": "Distribution services"
+  },
+  {
+    "ticker": "WENTEL",
+    "name": "Wentel Engineering Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "WESTRVR",
+    "name": "West River Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "WIDAD",
+    "name": "Widad Group Bhd.",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "WILLOW",
+    "name": "Willowglen MSC Bhd.",
+    "sector": "Electronic technology"
+  },
+  {
+    "ticker": "WINSTAR",
+    "name": "Winstar Capital Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "WONG",
+    "name": "Wong Engineering Corp. Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "WOODLAN",
+    "name": "Woodlandor Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "WPRTS",
+    "name": "Westports Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "WTEC",
+    "name": "WTEC GROUP BHD",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "WTHORSE",
+    "name": "White Horse Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "WTK",
+    "name": "WTK Holdings Bhd.",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "XDL",
+    "name": "XiDeLang Holdings Ltd.",
+    "sector": "Consumer non-durables"
+  },
+  {
+    "ticker": "XIN",
+    "name": "XIN Synergy Grp Bhd",
+    "sector": "Non-energy minerals"
+  },
+  {
+    "ticker": "XINHWA",
+    "name": "Xin Hwa Holdings Bhd.",
+    "sector": "Transportation"
+  },
+  {
+    "ticker": "XL",
+    "name": "XL Holdings Bhd",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "XOX",
+    "name": "XOX Bhd.",
+    "sector": "Communications"
+  },
+  {
+    "ticker": "XOXNET",
+    "name": "XOX NETWORKS BERHAD",
+    "sector": "Consumer services"
+  },
+  {
+    "ticker": "XOXTECH",
+    "name": "Xox Technology Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "Y&G",
+    "name": "Y&G Corporation Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "YB",
+    "name": "YB Ventures Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "YBS",
+    "name": "YBS International Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "YENHER",
+    "name": "Yenher Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "YEWLEE",
+    "name": "Yew Lee Pacific Group Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "YGL",
+    "name": "YGL Convergence Bhd.",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "YINSON",
+    "name": "Yinson Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "YLI",
+    "name": "YLI Holdings Bhd.",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "YNHPROP",
+    "name": "YNH Property Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "YOCB",
+    "name": "Yoong Onn Corp. Bhd.",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "YONGTAI",
+    "name": "Yong Tai Bhd.",
+    "sector": "Finance"
+  },
+  {
+    "ticker": "YSPSAH",
+    "name": "Y.S.P. Southeast Asia Holding Bhd.",
+    "sector": "Health technology"
+  },
+  {
+    "ticker": "YTL",
+    "name": "YTL Corp Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "YTLPOWR",
+    "name": "YTL Power International Bhd.",
+    "sector": "Utilities"
+  },
+  {
+    "ticker": "YXPM",
+    "name": "YX Precious Metals Bhd",
+    "sector": "Consumer durables"
+  },
+  {
+    "ticker": "ZANTAT",
+    "name": "Zantat Holdings Bhd.",
+    "sector": "Process industries"
+  },
+  {
+    "ticker": "ZECON",
+    "name": "Zecon Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ZELAN",
+    "name": "Zelan Bhd.",
+    "sector": "Industrial services"
+  },
+  {
+    "ticker": "ZENTECH",
+    "name": "Zen Tech International Bhd",
+    "sector": "Producer manufacturing"
+  },
+  {
+    "ticker": "ZETRIX",
+    "name": "Zetrix AI Bhd",
+    "sector": "Technology services"
+  },
+  {
+    "ticker": "ZHULIAN",
+    "name": "Zhulian Corporation Bhd.",
+    "sector": "Producer manufacturing"
+  }
+]

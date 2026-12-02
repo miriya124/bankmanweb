@@ -1,14 +1,13 @@
 'use client';
-import { useState } from 'react';
-import { usePathname } from 'next/navigation';
+import {useRef,useState,useSyncExternalStore} from 'react';
+import {usePathname} from 'next/navigation';
 import Link from 'next/link';
-import { ArrowUpRight, Menu, X } from 'lucide-react';
+import {ChevronDown,Menu,X} from 'lucide-react';
 import {ThemeToggle} from './ThemeToggle';
-import { Brand } from './Brand';
-import { navigation } from '@/config/site';
-export function Header() {
-  const pathname = usePathname();
-  const [open, setOpen] = useState(false);
-  if (pathname.startsWith('/dashboard')) return null;
-  return <><div className="demo-bar"><span className="status-dot"/> Fictional platform. Real learning.<Link prefetch={false} href="/sources#disclaimer">Educational purpose only <ArrowUpRight size={12}/></Link></div><header className="site-header"><div className="header-inner"><Brand/><nav aria-label="Primary navigation" id="primary-menu" className={open ? 'primary-nav is-open' : 'primary-nav'}>{navigation.map(n => <Link prefetch={false} key={n.href} href={n.href} aria-current={pathname.startsWith(n.href) ? 'page' : undefined} onClick={() => setOpen(false)}>{n.label}</Link>)}<Link prefetch={false} href="/dashboard" className="button nav-cta" onClick={() => setOpen(false)}>Quants Terminal <ArrowUpRight size={15}/></Link></nav><ThemeToggle/><button className="menu-toggle" aria-controls="primary-menu" aria-expanded={open} aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}>{open ? <X/> : <Menu/>}</button></div></header></>;
+import {Brand} from './Brand';
+import {AuthActions} from '@/components/auth/AuthActions';
+const subscribe=()=>()=>{};
+export function Header(){const pathname=usePathname(),[open,setOpen]=useState(false),[productsOpen,setProductsOpen]=useState(false),products=useRef<HTMLDivElement>(null),trigger=useRef<HTMLButtonElement>(null);const native=useSyncExternalStore(subscribe,()=> 'popover' in HTMLElement.prototype,()=>false);const close=()=>{setOpen(false);setProductsOpen(false);if(native&&products.current?.matches(':popover-open'))products.current.hidePopover();};if(pathname.startsWith('/dashboard'))return null;
+return <><header className="site-header reference-header"><div className="header-inner"><Brand/><nav aria-label="Primary navigation" id="primary-menu" className={open?'primary-nav is-open':'primary-nav'} onKeyDown={e=>{if(e.key==='Escape'){close();trigger.current?.focus();}}}><div className="products-navigation"><button ref={trigger} type="button" className="products-trigger" aria-expanded={productsOpen} aria-controls="products-navigation" popoverTarget={native?'products-navigation':undefined} onClick={()=>{if(!native)setProductsOpen(v=>!v);}}>Products <ChevronDown size={15}/></button><div id="products-navigation" ref={products} className="products-navigation-list" popover={native?'auto':undefined} hidden={!native&&!productsOpen} onToggle={e=>{if(native){const shown=e.currentTarget.matches(':popover-open');setProductsOpen(shown);if(shown&&trigger.current){const box=trigger.current.getBoundingClientRect();e.currentTarget.style.left=`${Math.max(12,Math.min(box.left,window.innerWidth-280))}px`;e.currentTarget.style.top=`${Math.min(box.bottom+10,window.innerHeight-300)}px`;}}}}>{[{href:'/markets/#malaysia',title:'Malaysia stocks',text:'Bursa equities and local market risks'},{href:'/markets/#international',title:'US stocks',text:'International exposure and currency risk'},{href:'/markets/#etfs',title:'ETFs',text:'Understand the basket behind the ticker'},{href:'/stocks/?market=MY',title:'Stock directory',text:'Search 1,128 Malaysian entries'},{href:'/getting-started/',title:'Digital onboarding',text:'An illustrative e-KYC walkthrough'}].map(p=><Link prefetch={false} href={p.href} key={p.title} onClick={close}><strong>{p.title}</strong><small>{p.text}</small></Link>)}</div></div>{[{href:'/pricing/',label:'Pricing'},{href:'/learn/',label:'Learn'},{href:'/why-us/',label:'About Quants'},{href:'/help/',label:'Help center'},{href:'/dashboard/',label:'Quants Terminal'}].map(n=><Link prefetch={false} key={n.href} href={n.href} aria-current={pathname.startsWith(n.href)?'page':undefined} onClick={close}>{n.label}</Link>)}<AuthActions onNavigate={close}/></nav><span className="sandbox-status">Sandbox</span><ThemeToggle/><button className="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded={open} aria-label={open?'Close menu':'Open menu'} onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></div></header></>;
 }
+

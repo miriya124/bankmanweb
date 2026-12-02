@@ -15,12 +15,12 @@ const glossary = [
   ['Candlestick', 'A chart mark summarising an interval’s open, high, low and close prices. It is historical information, not a promise.'],
   ['e-KYC', 'Electronic know-your-customer: a real provider’s digital process for checking customer identity and eligibility. This site only explains it.'],
   ['MFA', 'Multi-factor authentication: using more than one verification factor for account access. Never disclose your one-time passcode.'],
-  ['Margin', 'Borrowed money used for investing. It adds repayment obligations and can magnify losses. This fictional platform is cash-only.'],
+  ['Margin', 'Borrowed money used for investing. It adds repayment obligations and can magnify losses. The account model is cash-only.'],
 ];
 
 const questions = [
   { question: 'A chart shows a strong price rise. What does that tell you?', options: ['The investment will keep rising.', 'Prices rose during the displayed period; future results remain uncertain.', 'The security is suitable for every investor.'], correct: 1, explanation: 'A chart describes past observations. It does not guarantee a future return or establish suitability.' },
-  { question: 'The calculator shows RM5 brokerage. Is that the complete cost?', options: ['Yes, every other cost is included.', 'Yes, if the trade is small.', 'No. Other market, tax or FX costs may apply.'], correct: 2, explanation: 'Our estimator calculates fictional brokerage only. Read the exclusions and a real provider’s full schedule.' },
+  { question: 'The calculator shows RM5 brokerage. Is that the complete cost?', options: ['Yes, every other cost is included.', 'Yes, if the trade is small.', 'No. Other market, tax or FX costs may apply.'], correct: 2, explanation: 'The estimator calculates brokerage only. Read the exclusions and a real provider’s full schedule.' },
   { question: 'Someone promises guaranteed profits and asks for an urgent transfer. What is the safer first step?', options: ['Pause and independently check the entity and its official contact details.', 'Transfer a small amount to test it.', 'Trust a screenshot of a licence.'], correct: 0, explanation: 'Urgency and guaranteed profits are warning signs. Use the SC Investment Checker and verify independently.' },
 ];
 

@@ -52,3 +52,18 @@ Possible review areas include factual accuracy, clearer investor-protection expl
 | Pending | Exact disclaimer, brand, fictional fees and completed website | Pending | Pending | Pending |
 
 Before submission, recheck time-sensitive figures and the production URL. The group remains responsible for the final content, including errors in AI-generated material. This document is not evidence of lecturer approval, course submission or completed human review.
+
+## 2 December 2026 — Additional AI-assisted work
+Codex implemented the supplied homepage reference hierarchy with original Quants content, local demo nickname registration/login, help page and terminal persona handoff. Codex ran the production build, lint, trading tests and browser smoke/accessibility checks. These are AI-assisted changes; the pending human-review records above remain pending.
+
+### Device-led design revision — 2 December 2026
+Codex replaced the rejected photography direction with original SVG device frames and a phone illustration informed by user-supplied references. It adjusted marketing page layouts and copy and ran build, lint, responsive browser and accessibility checks. This does not establish completed human review or authorship of three human refinements.
+
+### Help and About pages — 2 December 2026
+Codex used the supplied screenshots as a layout reference to implement a searchable Help Center and a project-based About page. Copy, topic categories and values were adapted to the actual educational Quants features. No real staff identities or company-history claims were fabricated. These AI-assisted changes do not complete the pending human-review requirements.
+
+### Institutional copy revision — 2 December 2026
+Codex audited website/terminal copy, implemented root SKILL.md and legal-placement rules, rewrote About/Vision/Pricing, researched transaction-charge references and validated the interface. Primary fee references checked: Rakuten Trade fees and KenTrade FAQ, 2 December 2026. AI-assisted changes do not complete the pending human refinement records above.
+
+### Company organisation copy — 2 December 2026
+Codex rewrote About around company values, departments and executive responsibilities following the user's clarification, and moved the competitor benchmark to a separate page. Management names remain unfilled with the user's approval; no individual biographies were invented. This is AI-assisted content, not a completed human refinement record.

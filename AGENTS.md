@@ -149,3 +149,6 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Current copy and legal-placement amendment — 2 December 2026
+The user's latest explicit copy instructions supersede earlier requirements for repeated educational indicators and disclaimers throughout the interface. Read root SKILL.md before drafting or changing user-facing text. Render one Sandbox header badge and the full legal notice only in the active page footer (terminal footer on dashboard); remove repeated platform disclaimers from page bodies/cards/modals. Preserve source references, accurate market-data labels, investment-risk education, fee scope, validation and reset confirmations. All factual/non-brokerage boundaries remain: no invented licence, direct order routing, real accounts, execution speed or customer claims.
